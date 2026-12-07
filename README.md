@@ -48,5 +48,6 @@ Secrets: `AUR_SSH_KEY` (dedicated ed25519 key registered on the AUR account), `A
 | varlock-bin | [aur](https://aur.archlinux.org/packages/varlock-bin) | https://varlock.dev |
 | velo-bin | [aur](https://aur.archlinux.org/packages/velo-bin) | https://github.com/avihaymenahem/velo |
 | vex-tui-bin | [aur](https://aur.archlinux.org/packages/vex-tui-bin) | https://github.com/CodeOne45/vex-tui |
+| weavon-bin | [aur](https://aur.archlinux.org/packages/weavon-bin) | https://weavon.org |
 
 Not auto-updated (aur-checker skips them): `bleamd-git`, `mcp-cli-git` (VCS packages).

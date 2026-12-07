@@ -9,8 +9,6 @@ PKGBUILDs for the AUR packages maintained by [anjanaya](https://aur.archlinux.or
 - The build job holds no secrets and no sudo (upstream build code runs there). The separate publish job has the AUR key; it re-derives every bump from `main` and publishes only if that matches what was test-built, via `scripts/publish-aur.sh` (fresh clone, copy tracked files, commit, push; never force), then commits here as the bot. Any failed build, rejected artifact, or failed push turns the run red.
 - Pushing a PKGBUILD change to `main` yourself triggers the same publish step for the changed dirs. **Never push to AUR from a local machine.**
 
-Secrets: `AUR_SSH_KEY` (dedicated ed25519 key registered on the AUR account), `AUR_COMMIT_NAME`, `AUR_COMMIT_EMAIL` (identity for AUR commits). The built-in `GITHUB_TOKEN` covers upstream API rate limits.
-
 ## Packages
 
 | Package | AUR | Upstream |

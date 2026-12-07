@@ -25,6 +25,7 @@ Secrets: `AUR_SSH_KEY` (dedicated ed25519 key registered on the AUR account), `A
 | eugene-bin | [aur](https://aur.archlinux.org/packages/eugene-bin) | https://github.com/kaaveland/eugene |
 | forgejo-mcp-bin | [aur](https://aur.archlinux.org/packages/forgejo-mcp-bin) | https://git.b4mad.industries/agentic-forges/forgejo-mcp |
 | glm-bin | [aur](https://aur.archlinux.org/packages/glm-bin) | https://github.com/xqsit94/glm |
+| gora-desktop-bin | [aur](https://aur.archlinux.org/packages/gora-desktop-bin) | https://github.com/coytx/gora |
 | grafanactl-bin | [aur](https://aur.archlinux.org/packages/grafanactl-bin) | https://github.com/grafana/grafanactl |
 | kotlin-toolchain | [aur](https://aur.archlinux.org/packages/kotlin-toolchain) | https://kotlin-toolchain.org |
 | mcp-cli-git | [aur](https://aur.archlinux.org/packages/mcp-cli-git) | https://github.com/philschmid/mcp-cli |
@@ -42,6 +43,7 @@ Secrets: `AUR_SSH_KEY` (dedicated ed25519 key registered on the AUR account), `A
 | rpg | [aur](https://aur.archlinux.org/packages/rpg) | https://github.com/NikolayS/rpg |
 | scarlet-bin | [aur](https://aur.archlinux.org/packages/scarlet-bin) | https://github.com/Forward-Future/scarlet |
 | squawk-bin | [aur](https://aur.archlinux.org/packages/squawk-bin) | https://squawkhq.com/ |
+| tetheron-bin | [aur](https://aur.archlinux.org/packages/tetheron-bin) | https://github.com/tetheron/tetheron |
 | ttl-bin | [aur](https://aur.archlinux.org/packages/ttl-bin) | https://github.com/lance0/ttl |
 | turso-cli | [aur](https://aur.archlinux.org/packages/turso-cli) | https://github.com/tursodatabase/turso-cli |
 | turso-cli-bin | [aur](https://aur.archlinux.org/packages/turso-cli-bin) | https://github.com/tursodatabase/turso-cli |

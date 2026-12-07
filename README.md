@@ -26,6 +26,7 @@ PKGBUILDs for the AUR packages maintained by [anjanaya](https://aur.archlinux.or
 | gora-desktop-bin | [aur](https://aur.archlinux.org/packages/gora-desktop-bin) | https://github.com/coytx/gora |
 | grafanactl-bin | [aur](https://aur.archlinux.org/packages/grafanactl-bin) | https://github.com/grafana/grafanactl |
 | kotlin-toolchain | [aur](https://aur.archlinux.org/packages/kotlin-toolchain) | https://kotlin-toolchain.org |
+| lakeserve-bin | [aur](https://aur.archlinux.org/packages/lakeserve-bin) | https://github.com/contrastdata/lakeserve |
 | mcp-cli-git | [aur](https://aur.archlinux.org/packages/mcp-cli-git) | https://github.com/philschmid/mcp-cli |
 | open-pencil-bin | [aur](https://aur.archlinux.org/packages/open-pencil-bin) | https://github.com/open-pencil/open-pencil |
 | pgbook-bin | [aur](https://aur.archlinux.org/packages/pgbook-bin) | https://github.com/pgrundev/pgbook |

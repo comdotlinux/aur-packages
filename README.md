@@ -39,6 +39,7 @@ PKGBUILDs for the AUR packages maintained by [anjanaya](https://aur.archlinux.or
 | qodana-cli-bin | [aur](https://aur.archlinux.org/packages/qodana-cli-bin) | https://github.com/JetBrains/qodana-cli |
 | ralph-tui | [aur](https://aur.archlinux.org/packages/ralph-tui) | https://github.com/subsy/ralph-tui |
 | redpanda-bin | [aur](https://aur.archlinux.org/packages/redpanda-bin) | https://github.com/redpanda-data/redpanda |
+| rex-terminal-bin | [aur](https://aur.archlinux.org/packages/rex-terminal-bin) | https://github.com/Gazi2050/rex |
 | rpg | [aur](https://aur.archlinux.org/packages/rpg) | https://github.com/NikolayS/rpg |
 | scarlet-bin | [aur](https://aur.archlinux.org/packages/scarlet-bin) | https://github.com/Forward-Future/scarlet |
 | squawk-bin | [aur](https://aur.archlinux.org/packages/squawk-bin) | https://squawkhq.com/ |

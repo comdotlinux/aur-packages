@@ -40,6 +40,7 @@ Secrets: `AUR_SSH_KEY` (dedicated ed25519 key registered on the AUR account), `A
 | ralph-tui | [aur](https://aur.archlinux.org/packages/ralph-tui) | https://github.com/subsy/ralph-tui |
 | redpanda-bin | [aur](https://aur.archlinux.org/packages/redpanda-bin) | https://github.com/redpanda-data/redpanda |
 | rpg | [aur](https://aur.archlinux.org/packages/rpg) | https://github.com/NikolayS/rpg |
+| scarlet-bin | [aur](https://aur.archlinux.org/packages/scarlet-bin) | https://github.com/Forward-Future/scarlet |
 | squawk-bin | [aur](https://aur.archlinux.org/packages/squawk-bin) | https://squawkhq.com/ |
 | ttl-bin | [aur](https://aur.archlinux.org/packages/ttl-bin) | https://github.com/lance0/ttl |
 | turso-cli | [aur](https://aur.archlinux.org/packages/turso-cli) | https://github.com/tursodatabase/turso-cli |

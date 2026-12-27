@@ -17,6 +17,7 @@ PKGBUILDs for the AUR packages maintained by [anjanaya](https://aur.archlinux.or
 | bleamd-git | [aur](https://aur.archlinux.org/packages/bleamd-git) | https://github.com/guttermonk/bleamd |
 | clangen-bin | [aur](https://aur.archlinux.org/packages/clangen-bin) | https://clangen.io |
 | codeburn-desktop-bin | [aur](https://aur.archlinux.org/packages/codeburn-desktop-bin) | https://github.com/getagentseal/codeburn |
+| dardo-bin | [aur](https://aur.archlinux.org/packages/dardo-bin) | https://heydardo.com |
 | data-peek-bin | [aur](https://aur.archlinux.org/packages/data-peek-bin) | https://www.datapeek.dev |
 | enject | [aur](https://aur.archlinux.org/packages/enject) | https://github.com/GreatScott/enject |
 | epinio-bin | [aur](https://aur.archlinux.org/packages/epinio-bin) | https://epinio.io |
